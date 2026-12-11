@@ -1,0 +1,65 @@
+body {
+  background: #f4f7fb;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+.stat-card {
+  background: #fff;
+  border: 1px solid #e8edf5;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(25, 45, 80, 0.04);
+}
+.stat-number {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: #0d6efd;
+  margin-top: 8px;
+}
+.card {
+  border-radius: 14px;
+  overflow: hidden;
+}
+.table thead th {
+  background: #edf4ff;
+  color: #344563;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.table td {
+  padding: 13px 10px;
+}
+.btn {
+  border-radius: 8px;
+}
+.form-control {
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+}
+.form-card {
+  max-width: 650px;
+  border-radius: 16px;
+}
+.login-bg {
+  background: linear-gradient(135deg, #eaf2ff, #f7f9fc);
+}
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 18px;
+}
+.brand-icon {
+  width: 58px;
+  height: 58px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  color: #fff;
+  background: #0d6efd;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
